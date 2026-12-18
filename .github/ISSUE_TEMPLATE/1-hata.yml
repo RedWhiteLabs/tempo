@@ -1,0 +1,29 @@
+name: Hata bildir
+description: Tempo beklediğin gibi çalışmadıysa
+labels: [bug]
+body:
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptığını, ne beklediğini ve ne olduğunu yaz. Ekran görüntüsünü buraya sürükleyebilirsin.
+      placeholder: Bütün gün çalıştım ama Gün sekmesinde yalnızca 2 saat görünüyor.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Tempo sürümü
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Yazdıkların ve eklediğin görüntüler herkese açıktır. Kişisel bilgi varsa önce kapat.

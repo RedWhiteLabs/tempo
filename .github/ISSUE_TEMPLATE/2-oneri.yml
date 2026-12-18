@@ -1,0 +1,11 @@
+name: Öneri
+description: Eksik bulduğun ya da farklı olmasını istediğin bir şey
+labels: [enhancement]
+body:
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Ne olsun istersin?
+      description: Hangi işini kolaylaştıracağını da yaz.
+    validations:
+      required: true
